@@ -1,0 +1,21 @@
+fx_version 'cerulean'
+game 'gta5'
+lua54 'yes'
+
+name 'pigeon-no-health-regen'
+author 'Pigeon Studios'
+description 'Stops GTA healing hurt players by itself, or slows it down and sets how far it heals.'
+version '0.1.0'
+repository 'https://github.com/pigeon-studios-uk/pigeon-no-health-regen'
+
+-- Pigeon Studios version registry entry, read by server/version_check.lua.
+pigeon_slug 'pigeon-no-health-regen'
+
+client_scripts {
+    'configuration/config.lua',
+    'client/main.lua',
+}
+
+server_scripts {
+    'server/version_check.lua',
+}
