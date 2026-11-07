@@ -10,6 +10,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-11-07
+
 First release.
 
 ### Highlights
@@ -25,4 +27,5 @@ First release.
 - Applied again on respawn and every `Config.ReapplySeconds`, and GTA's healing put back when the resource stops.
 - Update checker from the Pigeon Studios version registry.
 
-[Unreleased]: https://github.com/pigeon-studios-uk/pigeon-no-health-regen/commits/main
+[Unreleased]: https://github.com/pigeon-studios-uk/pigeon-no-health-regen/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/pigeon-studios-uk/pigeon-no-health-regen/releases/tag/v1.0.0
